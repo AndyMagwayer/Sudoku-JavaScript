@@ -22,4 +22,6 @@ On July 6, 1895, Le Siècle's rival, La France, refined the puzzle so that it wa
 
 These weekly puzzles were a feature of French newspapers such as L'Écho de Paris for about a decade, but disappeared about the time of World War I.[9]
 
+## Try the solver without changing code
 
+Open [`index.html`](index.html), enter a known puzzle in the grid, then click **Solve**. Compare the result with the puzzle's expected solution and check that givens were preserved. The page separates `#sudoku-grid` and the solve control from the logic in [`script.js`](script.js).
