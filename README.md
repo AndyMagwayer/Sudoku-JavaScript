@@ -1,4 +1,11 @@
 # Sudoku-JavaScript
+
+## Input rules and a fresh puzzle
+
+Use digits 1–9 and leave unknown cells blank. [script.js](script.js) treats blanks as zero, picks the first empty cell, and backtracks when a candidate conflicts with its row, column or box. The solver does not separately validate all the starting clues, so a filled grid is not proof that it was valid.
+
+Reload before entering a different puzzle. The interface marks original entries with a class and does not clear those marks between runs; reloading restores a fresh 9×9 grid.
+
 Hello everyone, I am gonna showing to you how to code a Sudoku Solver with JavaScript. With this code you can solve any sudoku puzzles! just input numbers then click on solve puzzle❗️
 
 ## screenshot: ![Sudoku Image](https://github.com/AndyMagwayer/Sudoku-JavaScript/blob/main/screenshot%20(1).jpg)
