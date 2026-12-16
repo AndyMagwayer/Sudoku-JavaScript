@@ -22,4 +22,18 @@ On July 6, 1895, Le Siècle's rival, La France, refined the puzzle so that it wa
 
 These weekly puzzles were a feature of French newspapers such as L'Écho de Paris for about a decade, but disappeared about the time of World War I.[9]
 
+## A reproducible one-cell fixture
 
+Enter the grid below, leaving the final cell blank (`.` in the fixture). The solver should fill it with **9** and leave the other 80 cells unchanged. [`script.js`](script.js) gives solved outputs a separate `solved` class and reveals each output with a short delay.
+
+```text
+534678912
+672195348
+198342567
+859761423
+426853791
+713924856
+961537284
+287419635
+34528617.
+```
