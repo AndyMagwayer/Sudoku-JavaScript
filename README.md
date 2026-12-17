@@ -22,4 +22,6 @@ On July 6, 1895, Le Siècle's rival, La France, refined the puzzle so that it wa
 
 These weekly puzzles were a feature of French newspapers such as L'Écho de Paris for about a decade, but disappeared about the time of World War I.[9]
 
+## Check the generated field constraints
 
+[`script.js`](script.js) creates number inputs without a minimum or maximum. It then converts nonempty values with `parseInt`. Unlike a single-digit validation rule, that conversion can accept out-of-range integers or truncate decimals. Check for exactly one digit from 1 to 9 before integrating the demo into another app.
