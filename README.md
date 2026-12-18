@@ -22,4 +22,6 @@ On July 6, 1895, Le Siècle's rival, La France, refined the puzzle so that it wa
 
 These weekly puzzles were a feature of French newspapers such as L'Écho de Paris for about a decade, but disappeared about the time of World War I.[9]
 
+## Tell solving time from reveal time
 
+[`script.js`](script.js) first completes the recursive search, then reveals the filled cells in row order, waiting 20 ms after each new value. The visible delay depends on how many blanks were filled. Measure the solver separately from the reveal if comparing difficulty or performance.
