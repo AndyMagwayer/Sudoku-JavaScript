@@ -22,4 +22,6 @@ On July 6, 1895, Le Siècle's rival, La France, refined the puzzle so that it wa
 
 These weekly puzzles were a feature of French newspapers such as L'Écho de Paris for about a decade, but disappeared about the time of World War I.[9]
 
+## Trace a cell by row and column
 
+[script.js](script.js) generates IDs of the form `cell-<row>-<col>` using zero-based indexes, then uses those same IDs to read the board and paint solutions. The center cell is `cell-4-4`. If changing the markup for a custom grid, keep the generated ID contract or update both passes.
