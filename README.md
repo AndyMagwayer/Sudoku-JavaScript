@@ -23,3 +23,7 @@ On July 6, 1895, Le Siècle's rival, La France, refined the puzzle so that it wa
 These weekly puzzles were a feature of French newspapers such as L'Écho de Paris for about a decade, but disappeared about the time of World War I.[9]
 
 
+
+## Avoid overlapping solution reveals
+
+The Solve Puzzle listener in [script.js](script.js) starts an async function which awaits 20 ms for each painted cell. It does not disable the button or cancel a previous reveal. Clicking Solve again before the first reveal finishes can interleave two asynchronous painting passes. Test consecutive clicks during a many-blank puzzle and serialize or cancel a pending reveal in a future UI.
