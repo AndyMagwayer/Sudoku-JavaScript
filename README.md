@@ -23,3 +23,8 @@ On July 6, 1895, Le Siècle's rival, La France, refined the puzzle so that it wa
 These weekly puzzles were a feature of French newspapers such as L'Écho de Paris for about a decade, but disappeared about the time of World War I.[9]
 
 
+
+
+## The 3×3 box separators belong to table cells
+
+In [main.css](main.css), thick bottom and right separators are applied to every third `td`/row, not to the input controls. They mark the same 3×3 subgrids checked in [script.js](script.js). If adapting the interface to a CSS grid instead of a table, preserve a stronger edge after positions 3 and 6 to keep the puzzle's visual grouping clear.
