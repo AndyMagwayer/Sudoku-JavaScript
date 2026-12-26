@@ -22,4 +22,6 @@ On July 6, 1895, Le Siècle's rival, La France, refined the puzzle so that it wa
 
 These weekly puzzles were a feature of French newspapers such as L'Écho de Paris for about a decade, but disappeared about the time of World War I.[9]
 
+## Check visible focus while entering clues
 
+The grid fields are generated as numeric inputs in [script.js](script.js). [main.css](main.css) removes their outlines without a separate focus selector. Tab through the fields with no mouse and verify the active cell is apparent; a future focus-visible style should remain distinguishable from the green solved-cell background.
