@@ -22,4 +22,6 @@ On July 6, 1895, Le Siècle's rival, La France, refined the puzzle so that it wa
 
 These weekly puzzles were a feature of French newspapers such as L'Écho de Paris for about a decade, but disappeared about the time of World War I.[9]
 
+## Name generated cells by their puzzle coordinates
 
+The numeric inputs in [script.js](script.js) get IDs such as `cell-4-4` but no accessible label. A screen reader cannot rely on the visual box borders to announce which clue is being edited. An accessible adaptation should label each cell with its one-based row and column (for example `Row 5, column 5`) while retaining the zero-based IDs used by the solver.
