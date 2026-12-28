@@ -22,4 +22,6 @@ On July 6, 1895, Le Siècle's rival, La France, refined the puzzle so that it wa
 
 These weekly puzzles were a feature of French newspapers such as L'Écho de Paris for about a decade, but disappeared about the time of World War I.[9]
 
+## Validate an already filled board
 
+`solveSudokuHelper()` in [script.js](script.js) only calls `isValidMove()` when filling an empty (`0`) cell. A fully occupied board reaches `return true` even if its given values conflict. Try a completely filled grid containing duplicate digits in one row; a future validation step should reject contradictory clues before the search begins.
