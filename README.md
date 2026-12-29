@@ -22,4 +22,6 @@ On July 6, 1895, Le Siècle's rival, La France, refined the puzzle so that it wa
 
 These weekly puzzles were a feature of French newspapers such as L'Écho de Paris for about a decade, but disappeared about the time of World War I.[9]
 
+## Fit the 9-column board into a narrow viewport
 
+The nine inputs per row have a fixed 40px width in [main.css](main.css), before their borders and the table edge. At 320px the intended grid cannot fit without shrinking or overflow. Keep the nine-column structure and 3×3 boundaries intact; test the table width and Solve button at 320px and 400px instead of shrinking the text alone.
