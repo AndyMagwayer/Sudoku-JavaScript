@@ -22,4 +22,6 @@ On July 6, 1895, Le Siècle's rival, La France, refined the puzzle so that it wa
 
 These weekly puzzles were a feature of French newspapers such as L'Écho de Paris for about a decade, but disappeared about the time of World War I.[9]
 
+## Check native number-field affordances across engines
 
+[main.css](main.css) hides numeric spinner controls using only WebKit-prefixed pseudo-elements. Firefox may still render its default number-field appearance. When setting the grid's visual spacing, test numeric controls across browser engines rather than assuming the same spinner presentation; in an adaptation, retain a deliberate keyboard input path independently of spinner visibility.
