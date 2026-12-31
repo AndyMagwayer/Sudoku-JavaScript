@@ -22,4 +22,6 @@ On July 6, 1895, Le Siècle's rival, La France, refined the puzzle so that it wa
 
 These weekly puzzles were a feature of French newspapers such as L'Écho de Paris for about a decade, but disappeared about the time of World War I.[9]
 
+## A solution is not a uniqueness proof
 
+[script.js](script.js) returns from `solveSudokuHelper()` immediately when a recursive branch succeeds, rather than exploring any additional completions. The interface therefore shows at most one completion for the supplied clues. For a puzzle-authoring tool, use a separate solution counter (stopping at two is enough to detect non-uniqueness) after validating the givens; do not interpret a successful solve as proof the puzzle has exactly one solution.
