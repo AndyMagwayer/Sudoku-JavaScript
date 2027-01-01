@@ -22,4 +22,6 @@ On July 6, 1895, Le Siècle's rival, La France, refined the puzzle so that it wa
 
 These weekly puzzles were a feature of French newspapers such as L'Écho de Paris for about a decade, but disappeared about the time of World War I.[9]
 
+## Check the Solve button's resting and hover colors
 
+[main.css](main.css) uses 16px white text on `#039be5` for the Solve button, switching to `#0056b3` on hover. The resting fill gives approximately 3.07:1 contrast with white, below the 4.5:1 target for ordinary text. The hover fill has stronger contrast. Retain a clearly readable resting state as well as a distinct hover/focus state in a future styling pass.
